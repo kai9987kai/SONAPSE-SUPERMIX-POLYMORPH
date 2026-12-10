@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sonapse-supermix-polymorph"
+version = "0.1.0"
+description = "CPU research workbench for procedural navigation and informational tasks"
+requires-python = ">=3.12"
+dependencies = ["torch>=2.6,<3"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10", "playwright>=1.48,<2"]
+gym = ["gymnasium>=1,<2"]
+
+[project.scripts]
+polymorph = "polymorph.cli:main"
+
+[tool.setuptools]
+packages = ["polymorph"]
+
+[tool.setuptools.package-data]
+polymorph = ["web/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

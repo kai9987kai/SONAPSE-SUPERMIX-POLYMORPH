@@ -1,0 +1,11 @@
+{
+  "schema": "polymorph-pilot-v1",
+  "seeds": [101, 202, 303],
+  "arms": ["fixed", "uniform", "adaptive"],
+  "steps": 240,
+  "batch_size": 24,
+  "bank_worlds": 48,
+  "eval_cases": 24,
+  "learning_rate": 0.003
+}
+
