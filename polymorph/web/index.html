@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POLYMORPH Research Lab</title>
+<link rel="stylesheet" href="/lab.css">
+<script src="/lab.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="identity"><span class="mark" aria-hidden="true"></span><div><div class="parent">SONAPSE / SUPERMIX</div><div class="brand">POLYMORPH</div></div></div>
+  <nav aria-label="Laboratories">
+    <button type="button" data-page="world" aria-current="page">World lab</button>
+    <button type="button" data-page="text">Text lab</button>
+    <button type="button" data-page="evidence">Evidence</button>
+  </nav>
+</header>
+<main>
+<section id="world" class="page">
+  <div class="page-title"><div><h1>World lab</h1><p>Run the same seed with a trained policy, a control, or your own moves.</p></div><div id="world-state" class="status" role="status">Loading world</div></div>
+  <div class="workbench">
+    <aside class="panel">
+      <h2>World setup</h2>
+      <form id="world-form">
+        <label>World seed<input name="seed" type="number" value="17" required></label>
+        <label>Geometry<select name="geometry"><option value="island">Irregular island</option><option value="rectangle">Rectangle</option><option value="ellipse">Ellipse</option><option value="ring">Ring</option><option value="hex">Hex lattice</option><option value="torus">Torus</option><option value="portal">Portal graph</option></select></label>
+        <div class="pair"><label>Width<input name="width" type="number" min="4" max="256" value="18" required></label><label>Height<input name="height" type="number" min="4" max="256" value="13" required></label></div>
+        <div class="pair"><label>Wall density<input name="density" type="number" min="0" max=".65" step=".01" value=".18" required></label><label>Sensor loss<input name="noise" type="number" min="0" max="1" step=".01" value="0" required></label></div>
+        <label>Gate closes at tick <small>0 disables</small><input name="switch" type="number" min="0" max="500" value="8" required></label>
+        <label>Policy<select name="policy" id="world-policy"><option value="oracle">Shortest-path oracle</option><option value="reactive">Reactive control</option><option value="random">Random control</option><option value="manual">Manual</option></select></label>
+        <label>Route language<select name="language" class="languages"></select></label>
+        <button class="primary" type="submit">Generate world</button>
+      </form>
+    </aside>
+    <div class="stage panel">
+      <div class="stage-title"><h2>Simulation</h2><span id="world-size"></span></div>
+      <div class="canvas-wrap"><canvas id="map" width="780" height="540" aria-label="Seeded world map"></canvas></div>
+      <div class="legend"><span class="agent">Agent</span><span class="goal">Resource</span><span class="wall">Wall</span><span class="gate">Gate</span><span class="portal">Portal</span></div>
+      <div class="playback" id="playback"><button type="button" id="play">Play</button><button type="button" id="step">Step</button><input type="range" id="timeline" min="0" max="0" value="0" aria-label="Replay tick"><output id="clock">0 / 0</output></div>
+      <div id="manual" class="playback" hidden></div>
+    </div>
+    <aside class="panel inspector">
+      <h2>Observation</h2>
+      <div class="sensor" id="sensor" aria-label="5 by 5 local sensor"></div>
+      <dl><dt>Position</dt><dd id="position">—</dd><dt>Next action</dt><dd id="action">—</dd><dt>Gate state</dt><dd id="gate">—</dd></dl>
+      <div id="probabilities"></div>
+      <h2>Grounded route</h2>
+      <p id="ground-note">Planner instruction at the initial state.</p>
+      <div id="grounded" class="route"></div>
+    </aside>
+  </div>
+</section>
+<section id="text" class="page" hidden>
+  <div class="page-title"><div><h1>Text lab</h1><p>Generate a registry task and compare a compact reader against lexical controls.</p></div><div id="text-state" class="status" role="status"></div></div>
+  <div class="text-layout">
+    <aside class="panel"><h2>Task setup</h2>
+      <form id="text-form">
+        <label>Example index<input name="index" type="number" min="0" max="999999999" value="17" required></label>
+        <label>Split<select name="split"><option value="test">Test</option><option value="validation">Validation</option><option value="train">Train</option></select></label>
+        <label>Language<select name="language" class="languages"></select></label>
+        <label>Format<select name="genre"><option value="ledger">Ledger</option><option value="dialogue">Dialogue</option></select></label>
+        <label>Context tokens<input name="length" type="number" min="16" max="8192" value="48" required></label>
+        <label>Reader<select name="reader" id="reader"><option value="">Lexical controls</option></select></label>
+        <button class="primary" type="submit">Generate example</button>
+      </form>
+    </aside>
+    <div class="panel"><h2>Registry context</h2><pre id="document"></pre></div>
+    <aside class="panel"><h2>Answer comparison</h2><dl id="answers"></dl><div id="text-probs"></div></aside>
+  </div>
+</section>
+<section id="evidence" class="page" hidden>
+  <div class="page-title"><div><h1>Pilot evidence</h1><p>Frozen test profiles, three paired training seeds and independent controls.</p></div><a class="primary download" id="download" href="/api/receipt">Download receipt</a></div>
+  <div id="metrics" class="metrics"></div>
+  <div class="evidence-layout">
+    <div class="panel">
+      <div class="stage-title"><h2>Held-out performance</h2><label>Task<select id="task-kind"><option value="world">Navigation</option><option value="text">Registry QA</option></select></label></div>
+      <div id="results"></div>
+    </div>
+    <div class="panel"><h2>Curriculum exposure</h2><label>Run<select id="curriculum-run"></select></label><div id="curriculum"></div></div>
+  </div>
+</section>
+</main>
+</body>
+</html>
+
