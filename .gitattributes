@@ -1,0 +1,12 @@
+* text=auto
+*.py text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.pt binary
+
+
+evidence/*.json -text whitespace=cr-at-eol
+evidence/**/*.json -text whitespace=cr-at-eol
+*.jsonl text eol=lf

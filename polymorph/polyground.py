@@ -23,5 +23,6 @@ def paired(world, language="en"):
             "action": action, "instruction": DIRECTIONS[language][action] if route else None,
             "next_position": edges[action] if route else None,
             "path": [DIRECTIONS[language][i] for i in route],
-            "verification_status": "current-topology oracle" if route else "no movement required"}
+            "verification_status": ("current-topology oracle" if route else
+                                    "goal reached" if world.success else "no path in current topology")}
 

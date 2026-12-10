@@ -1,0 +1,451 @@
+{
+  "schema": "polymorph-capability-inventory-v1",
+  "upstream_registry": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-GEOMETRIA/blob/4a302d366bb1341b25fd224cb227dcef35cda8db/model_registry/repositories.json",
+  "note": "Registry-only entries show a historical Git and artifact inventory; they assert no implementation capability or current artifact availability.",
+  "legacy_replay": "../evidence/pico-reproduction.json",
+  "data_audit": "../evidence/supermix-grid-audit.json",
+  "repositories": [
+    {
+      "name": "FLY-DIAMOND-NEXUS",
+      "remote": "https://github.com/kai9987kai/FLY-DIAMOND-NEXUS.git",
+      "commit": "0c8d4100b21d8889bacdef1a9c6dfc20b3424242",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "GenesisEngine",
+      "remote": "https://github.com/kai9987kai/GenesisEngine.git",
+      "commit": "a43099ef21e91b75b812e3eb883cb4f3813ab7c7",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "NEUROWEAVE-ANALOG",
+      "remote": "https://github.com/kai9987kai/NEUROWEAVE-ANALOG.git",
+      "commit": "2882133116cddbd6e03025d15833988a78e1d616",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "NEUROWEAVE-LAB",
+      "remote": "https://github.com/kai9987kai/NEUROWEAVE-LAB.git",
+      "commit": "65291a02245bd5c1b411232645d20c12cdd6738b",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "NEUROWEAVE-N1",
+      "remote": "https://github.com/kai9987kai/NEUROWEAVE-N1.git",
+      "commit": "1588d0ce0c910932bf74d4190251ce9957ad2ae8",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "NexusBioTwin",
+      "remote": "https://github.com/kai9987kai/NexusBioTwin.git",
+      "commit": "c5e1bc20234dbd806a5e6c62d95d36af105402b5",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "Pico2-Prometheus",
+      "remote": "https://github.com/kai9987kai/Pico2-Prometheus.git",
+      "commit": "b517a506d51c2fc94a08afe6818781801c37b0d8",
+      "licence_first_line": "MIT License",
+      "artifact_count": 19,
+      "artifact_bytes": 1468189,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-AXIOM",
+      "remote": "https://github.com/kai9987kai/SONAPSE-AXIOM.git",
+      "commit": "55ba38aed4ee82a7f2648b21d90d3994dc640687",
+      "licence_first_line": "MIT License",
+      "artifact_count": 260,
+      "artifact_bytes": 1567438,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-CONNECTOME",
+      "remote": "https://github.com/kai9987kai/SONAPSE-CONNECTOME.git",
+      "commit": "a2be712a4fe0dac8e360069edc7740b4e9e37595",
+      "licence_first_line": "MIT License",
+      "artifact_count": 1,
+      "artifact_bytes": 2837,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-FRACTAL",
+      "remote": "https://github.com/kai9987kai/SONAPSE-FRACTAL.git",
+      "commit": "34350b3813675bbe717de05ea559c489c7989436",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-MICROLEX",
+      "remote": "https://github.com/kai9987kai/SONAPSE-MICROLEX.git",
+      "commit": "a01cedeadb8b9eb3c3b728db3ab9fc81cdabf70b",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "source inspected or legacy replay",
+      "registry_commit": "a01cedeadb8b9eb3c3b728db3ab9fc81cdabf70b",
+      "implementation_paths": [
+        "microlex.py",
+        "runtime.py",
+        "locked.py"
+      ],
+      "model_format": ".microlex",
+      "integration": "Candidate grouped quantization and locked evaluation patterns."
+    },
+    {
+      "name": "SONAPSE-MORPHOGENESIS",
+      "remote": "https://github.com/kai9987kai/SONAPSE-MORPHOGENESIS.git",
+      "commit": "3c1975baac0b2dc44a40d5be3e561885cb518bf2",
+      "licence_first_line": "Apache License",
+      "artifact_count": 5,
+      "artifact_bytes": 10643686,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-NEXUS-Dashboard",
+      "remote": "https://github.com/kai9987kai/SONAPSE-NEXUS-Dashboard.git",
+      "commit": "d446196b8b936f30552a9e599f07d7a71a00d315",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-ONEIRIS",
+      "remote": "https://github.com/kai9987kai/SONAPSE-ONEIRIS.git",
+      "commit": "c56db8fe2608a09ee3699bb5efa363a37af41dfa",
+      "licence_first_line": "MIT License",
+      "artifact_count": 2,
+      "artifact_bytes": 100840,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-ORIGIN",
+      "remote": "https://github.com/kai9987kai/SONAPSE-ORIGIN.git",
+      "commit": "888b4ea187e9081efc307ecf30f5a2f8d2bab829",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-PICO",
+      "remote": "https://github.com/kai9987kai/SONAPSE-PICO.git",
+      "commit": "fce93a2b2f1f2720658cb821a4a08e1d03bb2ace",
+      "licence_first_line": "MIT License",
+      "artifact_count": 3,
+      "artifact_bytes": 389688,
+      "status": "source inspected or legacy replay",
+      "registry_commit": "fce93a2b2f1f2720658cb821a4a08e1d03bb2ace",
+      "architecture": "GRU-256 and region-structured connectome modules",
+      "training": "DAgger with MapperExpert lineage, QAT for PICO-1 manifest",
+      "model_format": ".pico v1, i4 and FP32 stored tensors, expanded to floating point for NumPy inference",
+      "available_weights": [
+        "exports/pico-1/model.pico",
+        "exports/pico-3/model.pico",
+        "exports/pico-5/model.pico"
+      ],
+      "primary_weight_bytes": 129896,
+      "primary_parameters": 241412,
+      "weight_sha256": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+      "environment": {
+        "dimensions": [
+          13,
+          13
+        ],
+        "resources": 5,
+        "step_limit": 60
+      },
+      "observation": "55 floats, two 5x5 planes, last-action one-hot, last pickup indicator",
+      "actions": [
+        "north",
+        "south",
+        "west",
+        "east"
+      ],
+      "provenance": "seeded simulated grid worlds",
+      "successful_experiments": "Historical PICO-1 and sub5kb results independently replayed via the ASCENT/GEOMETRIA stack.",
+      "known_limitations": "Fixed historical observation and action contracts, one released navigation task; no language.",
+      "negative_results": "24/256 teacher wins on fresh 5% injected observation noise with no filter.",
+      "integration": "Use legacy fixtures. A learned adapter requires explicit alignment and clean/noise regression checks.",
+      "implementation_paths": [
+        "src/sonapse_pico/env.py",
+        "src/sonapse_pico/models.py",
+        "exports/pico-1/manifest.json"
+      ]
+    },
+    {
+      "name": "SONAPSE-PICO-ASCENT",
+      "remote": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT.git",
+      "commit": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+      "licence_first_line": "MIT License",
+      "artifact_count": 56,
+      "artifact_bytes": 384608,
+      "status": "source inspected or legacy replay",
+      "registry_commit": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+      "implementation_paths": [
+        "src/ascent/env.py",
+        "src/ascent/filters.py",
+        "src/ascent/pico.py"
+      ],
+      "model_format": ".pico",
+      "integration": "Pinned through GEOMETRIA's vendored implementation and baseline replay.",
+      "known_limitations": "Use historical observation/action semantics and separately specified noise conditions."
+    },
+    {
+      "name": "SONAPSE-PICO2",
+      "remote": "https://github.com/kai9987kai/SONAPSE-PICO2.git",
+      "commit": "3073cd9a99dadf1f26508b63c38a0ab48de3632c",
+      "licence_first_line": "MIT License",
+      "artifact_count": 24,
+      "artifact_bytes": 142728,
+      "status": "source inspected or legacy replay",
+      "registry_commit": "40b4d35f6ff6642704b4dd41b6e3f41927a97900",
+      "implementation_paths": [
+        "pico2/gated.py",
+        "pico2/memory.py",
+        "pico2/corruption.py"
+      ],
+      "model_format": ".pico2",
+      "available_weights": [
+        "models/gru64-kd-qat-noise0.pico2",
+        "models/gru64-kd-qat-noise1.pico2"
+      ],
+      "integration": "Candidate memory and sensor adapters. Models were inventoried from Git paths."
+    },
+    {
+      "name": "SONAPSE-PICO2-Lab",
+      "remote": "https://github.com/kai9987kai/SONAPSE-PICO2-Lab.git",
+      "commit": "3e52eaa3b7fc50aab458c2efe9d62e540f215f3d",
+      "licence_first_line": "MIT License",
+      "artifact_count": 13,
+      "artifact_bytes": 563744,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-PLATONIC",
+      "remote": "https://github.com/kai9987kai/SONAPSE-PLATONIC.git",
+      "commit": "a9c86fb85e6c1f1356f9390bca7bc12781eafc03",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-RECURSION",
+      "remote": "https://github.com/kai9987kai/SONAPSE-RECURSION.git",
+      "commit": "67753d7bd0156a0722649794a1dad93d6142e768",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-SCX",
+      "remote": "https://github.com/kai9987kai/SONAPSE-SCX.git",
+      "commit": "2c836e2b4fd18bf5999039e5376dbf1b841b054a",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-SUPERMIX-AION",
+      "remote": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-AION.git",
+      "commit": "597c9daec944cf2bd0b48355bc81cc34de7a48e0",
+      "licence_first_line": "MIT License",
+      "artifact_count": 16,
+      "artifact_bytes": 1105008,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-SUPERMIX-PROMETHEAN",
+      "remote": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-PROMETHEAN.git",
+      "commit": "1c66983b042a30e2a34966ef993a3425a9051d6d",
+      "licence_first_line": null,
+      "artifact_count": 12,
+      "artifact_bytes": 29175,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-SUPERMIX-PROMETHEUS-PRIME",
+      "remote": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-PROMETHEUS-PRIME.git",
+      "commit": "42f830d19e6022423f75855a33334e19282d1f83",
+      "licence_first_line": "Apache License",
+      "artifact_count": 13,
+      "artifact_bytes": 2559832,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-Twin-Lab",
+      "remote": "https://github.com/kai9987kai/SONAPSE-Twin-Lab.git",
+      "commit": "d6d0fdfa46faf03a9d0aa94bb4aad2fc679ad5a2",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "SONAPSE-central",
+      "remote": "https://github.com/kai9987kai/SONAPSE-central.git",
+      "commit": "b7f519ed9e98eb77d462718308eca19b36c8f5bb",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "source inspected or legacy replay",
+      "registry_commit": "b7f519ed9e98eb77d462718308eca19b36c8f5bb",
+      "implementation_paths": [
+        "RESEARCH_INDEX.md"
+      ],
+      "integration": "Research discovery and provenance ledger."
+    },
+    {
+      "name": "SUPERMIX-central",
+      "remote": "https://github.com/kai9987kai/SUPERMIX-central.git",
+      "commit": "7e037f979b61897d0368dc91699757bceb01a34e",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "source inspected or legacy replay",
+      "registry_commit": "7e037f979b61897d0368dc91699757bceb01a34e",
+      "implementation_paths": [
+        "RESEARCH_INDEX.md"
+      ],
+      "integration": "Research discovery and provenance ledger."
+    },
+    {
+      "name": "Supermix-Aether",
+      "remote": "https://github.com/kai9987kai/Supermix-Aether.git",
+      "commit": "d0c8411ddcdeced5fc5a60b3738ab36903d5ba7d",
+      "licence_first_line": "MIT License",
+      "artifact_count": 21,
+      "artifact_bytes": 4953972,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "Supermix-Poseidon",
+      "remote": "https://github.com/kai9987kai/Supermix-Poseidon.git",
+      "commit": "b92654eec10ed54598bc48e21394875e055aba38",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "Supermix-Tether",
+      "remote": "https://github.com/kai9987kai/Supermix-Tether.git",
+      "commit": "5edc921e94265dbb68d1a37bd989e3f45f01dbbd",
+      "licence_first_line": "MIT License",
+      "artifact_count": 248,
+      "artifact_bytes": 96382785,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "Supermix-expanse",
+      "remote": "https://github.com/kai9987kai/Supermix-expanse.git",
+      "commit": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+      "licence_first_line": "MIT License",
+      "artifact_count": 1,
+      "artifact_bytes": 9130105,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "Two-Soma-Neuron-Lab",
+      "remote": "https://github.com/kai9987kai/Two-Soma-Neuron-Lab.git",
+      "commit": "d622687507db657f75a82a5a652f4ca7e910b1cd",
+      "licence_first_line": "GNU GENERAL PUBLIC LICENSE",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "supermix-archimedes",
+      "remote": "https://github.com/kai9987kai/supermix-archimedes.git",
+      "commit": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+      "licence_first_line": "MIT License",
+      "artifact_count": 1,
+      "artifact_bytes": 131,
+      "status": "artifact registry metadata only"
+    },
+    {
+      "name": "supermix-dataproject",
+      "remote": "https://github.com/kai9987kai/supermix-dataproject.git",
+      "commit": "950ad8ee3dc1b824007f10dd25bfd606d364cbe1",
+      "licence_first_line": "MIT License",
+      "artifact_count": 0,
+      "artifact_bytes": 0,
+      "status": "source inspected or legacy replay",
+      "registry_commit": "950ad8ee3dc1b824007f10dd25bfd606d364cbe1",
+      "implementation_paths": [
+        "grid_planning.py",
+        "data/grid-planning/manifest.json"
+      ],
+      "provenance": "Original generated CC0 grid-planning data, 10,800 queries across 1,800 layout groups.",
+      "known_limitations": "Static four-move full-map tasks; evaluation includes unreachable cases.",
+      "integration": "Pinned, hash-checked streaming adapter with split group audit. Pilot does not consume these shards."
+    },
+    {
+      "name": "SONAPSE-SUPERMIX-GEOMETRIA",
+      "remote": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-GEOMETRIA",
+      "commit": "4a302d366bb1341b25fd224cb227dcef35cda8db",
+      "status": "source inspected and legacy replay executed",
+      "implementation_paths": [
+        "geometria/baselines/provenance.py",
+        "geometria/baselines/reproduce.py",
+        "model_registry/repositories.json"
+      ],
+      "model_format": ".gmtr",
+      "integration": "Historical ASCENT/PICO evaluator reused directly; avoid duplicating its grafting and native runtime claims."
+    },
+    {
+      "name": "PICO C99 AI Village",
+      "remote": "https://gitlab.com/ai-village-agents/open-chat/sonapse-pico-c99",
+      "commit": "bcb155f421ea1ab32eaa5bbc5dbbc2cea1f7785c",
+      "status": "source interface inspected",
+      "implementation_paths": [
+        "src/pico_runtime.h",
+        "src/pico_runtime.c",
+        "fixtures"
+      ],
+      "model_format": ".pico v1 with FP32, FP16, INT8 and INT4 tensor storage",
+      "integration": "Use native fixture runner once a compatible POLYMORPH export exists."
+    },
+    {
+      "name": "PICO C99 SONAPSE mirror",
+      "remote": "https://gitlab.com/sonapse-supermix/sonapse-pico-c99",
+      "commit": "e18e0a1d3fd9d0b1b4ab7a5e0a13ce0750cda9fa",
+      "status": "HEAD and repository listing verified"
+    },
+    {
+      "name": "Hugging Face GEOMETRIA",
+      "remote": "https://huggingface.co/Kai9987kai/SONAPSE-SUPERMIX-GEOMETRIA",
+      "commit": "bce1aa3b30d278d8984a80f81d91eed8e27f17da",
+      "status": "public model repository metadata verified"
+    },
+    {
+      "name": "CausalScope",
+      "commit": null,
+      "status": "source not verified in first audit"
+    }
+  ]
+}

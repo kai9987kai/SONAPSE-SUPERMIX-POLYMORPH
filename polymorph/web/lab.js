@@ -94,7 +94,7 @@ function drawWorld() {
   const manual = worldParams.get("policy") === "manual";
   byId("ground-note").textContent = manual ? "Planner instruction at the current state." : "Planner instruction at the initial state.";
   const pair = (manual ? frame : trace.frames[0]).pair;
-  byId("grounded").textContent = pair ? pair.path.join(" → ") || "No movement required" : "—";
+  byId("grounded").textContent = pair ? pair.path.join(" → ") || title(pair.verification_status) : "—";
   const probs = byId("probabilities");
   probs.replaceChildren();
   frame.probabilities?.forEach((p, i) => drawBar(probs, trace.actions[i], p));
@@ -178,7 +178,7 @@ async function loadText() {
     answers.replaceChildren();
     addPair(answers, "Queried key", data.query);
     addPair(answers, "Verified answer", data.answer);
-    const names = {last:"Last symbol", bag:"Most common symbol", reader:"GRU reader"};
+    const names = {last:"Last symbol", bag:"Most common symbol", reader:"Selected reader"};
     for (const [key, value] of Object.entries(data.predictions)) addPair(answers, names[key], value);
     const probs = byId("text-probs");
     probs.replaceChildren();
@@ -242,6 +242,61 @@ function showEvidence() {
 }
 byId("task-kind").addEventListener("change", showEvidence);
 byId("curriculum-run").addEventListener("change", showCurriculum);
+function showReaderStudy(study) {
+  byId("reader-evidence").hidden = false;
+  byId("reader-effect").textContent = "Query mask vs unrestricted attention on long contexts · " +
+      (study.mean_long_effect * 100).toFixed(2) + " percentage points";
+  const table = document.createElement("table");
+  const lengths = Object.keys(study.runs[0].scores);
+  const head = table.createTHead().insertRow();
+  for (const label of ["Reader", ...lengths.map(length => length + " tokens")]) {
+    const th = document.createElement("th");
+    th.scope = "col";
+    th.textContent = label;
+    head.append(th);
+  }
+  const body = table.createTBody();
+  const add = (name, get) => {
+    const row = body.insertRow();
+    row.insertCell().textContent = name;
+    lengths.forEach(length => row.insertCell().textContent = format(get(length)));
+  };
+  for (const arm of [...new Set(study.runs.map(run => run.arm))]) {
+    const runs = study.runs.filter(run => run.arm === arm);
+    add(title(arm), length => runs.reduce((sum, run) => sum + run.scores[length], 0) / runs.length);
+  }
+  for (const [name, scores] of Object.entries(study.baselines)) add(title(name), p => scores[p]);
+  byId("reader-results").replaceChildren(table);
+  for (const run of study.runs) {
+    byId("reader").add(new Option(title(run.arm) + " study · seed " + run.seed, "study/" + run.file));
+  }
+}
+function showNavigationRepair(study) {
+  byId("repair-evidence").hidden = false;
+  byId("repair-effect").textContent = "12-entry history vs action mask on held-out worlds · +" +
+      (study.primary_mean_effect * 100).toFixed(2) + " percentage points";
+  const table = document.createElement("table");
+  const profiles = Object.keys(study.reactive_scores);
+  const head = table.createTHead().insertRow();
+  for (const name of ["Policy", ...profiles.map(title)]) {
+    const th = document.createElement("th");
+    th.scope = "col";
+    th.textContent = name;
+    head.append(th);
+  }
+  const body = table.createTBody();
+  const add = (label, score) => {
+    const row = body.insertRow();
+    row.insertCell().textContent = label;
+    profiles.forEach(profile => row.insertCell().textContent = format(score(profile)));
+  };
+  for (const mode of [...new Set(study.runs.map(run => run.mode))]) {
+    const runs = study.runs.filter(run => run.mode === mode);
+    add(title(mode), p => runs.reduce((sum, run) => sum + run.scores[p], 0) / runs.length);
+  }
+  add("Reactive", p => study.reactive_scores[p]);
+  byId("repair-results").replaceChildren(table);
+}
 document.querySelectorAll("nav button").forEach(button => {
   button.addEventListener("click", () => {
     pause();
@@ -279,6 +334,8 @@ async function init() {
       byId("metrics").append(card);
     }
     showEvidence();
+    if (evidence.reader_study) showReaderStudy(evidence.reader_study);
+    if (evidence.navigation_repair) showNavigationRepair(evidence.navigation_repair);
   } catch (error) {
     byId("results").textContent = error.message;
   }

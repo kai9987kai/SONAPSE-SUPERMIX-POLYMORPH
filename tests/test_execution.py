@@ -51,3 +51,10 @@ def test_released_receipt_is_available_and_hashed():
     assert len(world["frames"][0]["probabilities"]) == 7
     assert sum(world["frames"][0]["probabilities"]) == pytest.approx(1)
 
+
+def test_supermix_adapter_rejects_unpinned_shard(tmp_path):
+    from polymorph.supermix_data import cases
+    (tmp_path / "test.jsonl.gz").write_bytes(b"unverified content")
+    with pytest.raises(ValueError, match="checksum mismatch"):
+        next(cases(tmp_path, "test"))
+

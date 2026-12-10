@@ -1,0 +1,6 @@
+# Direct versions measured on the Windows ARM64 pilot host.
+# Install the CPU PyTorch wheel appropriate for the platform first.
+torch==2.11.0
+numpy==2.4.3
+pytest==8.4.2
+gymnasium==1.4.0

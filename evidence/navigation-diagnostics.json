@@ -1,0 +1,23 @@
+{
+  "fixed": {
+    "success": 139,
+    "stationary_tail": 126,
+    "cycle_tail": 15,
+    "other_timeout": 5,
+    "mostly_rejected": 3
+  },
+  "uniform": {
+    "success": 204,
+    "stationary_tail": 62,
+    "cycle_tail": 13,
+    "mostly_rejected": 4,
+    "other_timeout": 5
+  },
+  "adaptive": {
+    "success": 205,
+    "stationary_tail": 62,
+    "cycle_tail": 13,
+    "mostly_rejected": 4,
+    "other_timeout": 4
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "source": "https://github.com/kai9987kai/supermix-dataproject",
+  "source_revision": "950ad8ee3dc1b824007f10dd25bfd606d364cbe1",
+  "license": "CC0-1.0",
+  "splits": {
+    "train": {
+      "cases": 7200,
+      "groups": 1200,
+      "reachable": 3600,
+      "sha256": "7d4892c18a8b623bbc8210f806ee576a52607c7435e4665cf6c7e6abe0f0410a"
+    },
+    "validation": {
+      "cases": 1800,
+      "groups": 300,
+      "reachable": 900,
+      "sha256": "6dde18e7d2fbb82326ef89f4ac586266eeaabd9bd3c41b942c4c4a0a8e1cfec0"
+    },
+    "test": {
+      "cases": 1800,
+      "groups": 300,
+      "reachable": 900,
+      "sha256": "53732e6eb47e335272e16b2c310f695a208ad086b6f14eaeb61a507ee44f17c5"
+    }
+  }
+}

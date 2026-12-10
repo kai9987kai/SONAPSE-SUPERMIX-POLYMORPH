@@ -1,0 +1,310 @@
+{
+ "vendor": {
+  "corruption.py": {
+   "expected": "87a0e17c13faa6740ec39bd98419c31a1a640cf3daa5898fedffbd76348604b3",
+   "actual": "87a0e17c13faa6740ec39bd98419c31a1a640cf3daa5898fedffbd76348604b3",
+   "ok": true
+  },
+  "env.py": {
+   "expected": "2a34fbe373154d9783747b69d6fbb0c2b6eb7cc1e36783a2282a51d7729b6c2d",
+   "actual": "2a34fbe373154d9783747b69d6fbb0c2b6eb7cc1e36783a2282a51d7729b6c2d",
+   "ok": true
+  },
+  "experts.py": {
+   "expected": "b9543858f758239f0eab6ee478a2c166f59390579b18790041fae641dddc4106",
+   "actual": "b9543858f758239f0eab6ee478a2c166f59390579b18790041fae641dddc4106",
+   "ok": true
+  },
+  "filters.py": {
+   "expected": "aebd585376528d5faedceedabf8300d77c2a1604f1ddac83e645e4db1c587f89",
+   "actual": "aebd585376528d5faedceedabf8300d77c2a1604f1ddac83e645e4db1c587f89",
+   "ok": true
+  },
+  "pico.py": {
+   "expected": "c29fe78377a5b9352a10ea4484e2228c1b6da4847a672b1794cf1f2fd5619a79",
+   "actual": "c29fe78377a5b9352a10ea4484e2228c1b6da4847a672b1794cf1f2fd5619a79",
+   "ok": true
+  },
+  "policy.py": {
+   "expected": "af388364a6e106e7af0409371f000b41edccde5992a11c14fd7132665c71bd37",
+   "actual": "af388364a6e106e7af0409371f000b41edccde5992a11c14fd7132665c71bd37",
+   "ok": true
+  },
+  "stats.py": {
+   "expected": "a2872a30c081f3e629a4a732c3c57b7b8254b0f5399a336be4064fad8973db9d",
+   "actual": "a2872a30c081f3e629a4a732c3c57b7b8254b0f5399a336be4064fad8973db9d",
+   "ok": true
+  }
+ },
+ "artifacts": {
+  "pico1_teacher.pico": {
+   "bytes": 129896,
+   "sha256": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+   "params_exact": 241412,
+   "model": {
+    "hidden": 256,
+    "in_dim": 55,
+    "kind": "gru"
+   },
+   "breakdown": {
+    "format": "pico v1",
+    "total": 129896,
+    "fixed_header": 12,
+    "json_header": 670,
+    "header_padding": 6,
+    "tensor_data": 126096,
+    "scales": 3080,
+    "payload_alignment_padding": 0,
+    "checksum": 32,
+    "tensors": {
+     "w_ih": {
+      "dtype": "i4",
+      "shape": [
+       768,
+       55
+      ],
+      "data": 21120,
+      "scales": 1536
+     },
+     "w_hh": {
+      "dtype": "i4",
+      "shape": [
+       768,
+       256
+      ],
+      "data": 98304,
+      "scales": 1536
+     },
+     "b_ih": {
+      "dtype": "f32",
+      "shape": [
+       1,
+       768
+      ],
+      "data": 3072,
+      "scales": 0
+     },
+     "b_hh": {
+      "dtype": "f32",
+      "shape": [
+       1,
+       768
+      ],
+      "data": 3072,
+      "scales": 0
+     },
+     "head_w": {
+      "dtype": "i4",
+      "shape": [
+       4,
+       256
+      ],
+      "data": 512,
+      "scales": 8
+     },
+     "head_b": {
+      "dtype": "f32",
+      "shape": [
+       1,
+       4
+      ],
+      "data": 16,
+      "scales": 0
+     }
+    }
+   }
+  },
+  "pico_student_sub5kb.pico": {
+   "bytes": 4572,
+   "sha256": "823a94f96a8aa6f26f81dfc2895039419e1b7441d2fbb10fb0c413d3fe48399d",
+   "params_exact": 5932,
+   "model": {
+    "hidden": 24,
+    "in_dim": 55,
+    "kind": "gru"
+   },
+   "breakdown": {
+    "format": "pico v1",
+    "total": 4572,
+    "fixed_header": 12,
+    "json_header": 747,
+    "header_padding": 1,
+    "tensor_data": 3484,
+    "scales": 296,
+    "payload_alignment_padding": 0,
+    "checksum": 32,
+    "tensors": {
+     "w_ih": {
+      "dtype": "i4",
+      "shape": [
+       72,
+       55
+      ],
+      "data": 1980,
+      "scales": 144
+     },
+     "w_hh": {
+      "dtype": "i4",
+      "shape": [
+       72,
+       24
+      ],
+      "data": 864,
+      "scales": 144
+     },
+     "b_ih": {
+      "dtype": "f32",
+      "shape": [
+       1,
+       72
+      ],
+      "data": 288,
+      "scales": 0
+     },
+     "b_hh": {
+      "dtype": "f32",
+      "shape": [
+       1,
+       72
+      ],
+      "data": 288,
+      "scales": 0
+     },
+     "head_w": {
+      "dtype": "i4",
+      "shape": [
+       4,
+       24
+      ],
+      "data": 48,
+      "scales": 8
+     },
+     "head_b": {
+      "dtype": "f32",
+      "shape": [
+       1,
+       4
+      ],
+      "data": 16,
+      "scales": 0
+     }
+    }
+   }
+  }
+ },
+ "counts": {
+  "pico1_teacher.pico": {
+   "hist_test0_200": {
+    "wins": 166,
+    "n": 200,
+    "wilson95": [
+     0.7718411632128769,
+     0.8757209211856075
+    ]
+   },
+   "hist_fresh_256_clean": {
+    "wins": 201,
+    "n": 256,
+    "wilson95": [
+     0.7308246695141416,
+     0.8310564122369333
+    ]
+   },
+   "hist_fresh_256_noise05": {
+    "wins": 24,
+    "n": 256,
+    "wilson95": [
+     0.06380984798927952,
+     0.13570203554343596
+    ]
+   },
+   "hist_fresh_256_noise05_gated": {
+    "wins": 187,
+    "n": 256,
+    "wilson95": [
+     0.6730030808131905,
+     0.7811199852595959
+    ]
+   }
+  },
+  "pico_student_sub5kb.pico": {
+   "hist_test0_200": {
+    "wins": 92,
+    "n": 200,
+    "wilson95": [
+     0.39233051748177505,
+     0.529177108651742
+    ]
+   },
+   "hist_test0p100k_128": {
+    "wins": 77,
+    "n": 128,
+    "wilson95": [
+     0.5149824061894308,
+     0.6822241494768653
+    ]
+   },
+   "hist_fresh_256_clean": {
+    "wins": 141,
+    "n": 256,
+    "wilson95": [
+     0.48954576437031205,
+     0.6105152501880986
+    ]
+   },
+   "hist_fresh_256_noise05": {
+    "wins": 35,
+    "n": 256,
+    "wilson95": [
+     0.09997371803403966,
+     0.18420517781733098
+    ]
+   },
+   "hist_fresh_256_noise05_gated": {
+    "wins": 121,
+    "n": 256,
+    "wilson95": [
+     0.41235568593292576,
+     0.5337653062279302
+    ]
+   }
+  }
+ },
+ "match": {
+  "pico1_teacher.pico": {
+   "hist_test0_200": true,
+   "hist_fresh_256_clean": true,
+   "hist_fresh_256_noise05": true,
+   "hist_fresh_256_noise05_gated": true
+  },
+  "pico_student_sub5kb.pico": {
+   "hist_test0_200": true,
+   "hist_test0p100k_128": true,
+   "hist_fresh_256_clean": true,
+   "hist_fresh_256_noise05": true,
+   "hist_fresh_256_noise05_gated": true
+  }
+ },
+ "directive_discrepancies": [
+  {
+   "claim": "Clean TEST0 success 201/242 (~83%)",
+   "finding": "No 242-episode set exists in the pinned sources. 201 is the teacher's count on the 256-layout fresh set (seeds 2,473,000-2,473,255) = 78.5%; on TEST0 (200 layouts from 2,000,000) it is 166/200 = 83.0%. The directive appears to mix the two."
+  },
+  {
+   "claim": "Approximately 219,092 parameters",
+   "finding": "The released tensors hold 241,412 values (dense GRU 768x55 + 768x256 + 2x768 biases + 4x256 head + 4). ASCENT reached the same conclusion; 219,092 matches no identified subset."
+  },
+  {
+   "claim": "28.41-fold reduction (129,896 / 4,572)",
+   "finding": "129,896 / 4,572 = 28.41 (file bytes); confirmed."
+  }
+ ],
+ "quick": false,
+ "reference": {
+  "mapper_expert_clean": 241,
+  "oracle_bfs_clean": 256,
+  "random_clean": 0,
+  "n": 256
+ },
+ "all_match": true
+}
