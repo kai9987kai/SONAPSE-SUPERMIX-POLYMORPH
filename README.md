@@ -5,6 +5,9 @@ generalise across procedural physical and informational environments. The first
 release includes a seeded simulator, two training campaigns, a frozen-policy
 repair study, 27 trained checkpoints and an interactive browser laboratory.
 
+The model release includes the trained checkpoints and exact benchmark
+receipts. [Hugging Face model repository](https://huggingface.co/Kai9987kai/SONAPSE-SUPERMIX-POLYMORPH)
+
 ## Run locally
 
 Requires Python 3.12 and PyTorch. Choose a CPU PyTorch build for your platform.
